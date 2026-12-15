@@ -1,0 +1,11 @@
+{
+  "path": "universes/10787454922/places/116503290877139",
+  "createTime": "2026-12-14T07:12:31.695Z",
+  "updateTime": "2026-12-14T09:10:15.542Z",
+  "displayName": "Fusion Incremental",
+  "description": "A incremental simulator where you fuse and merge stuff until you reach a PLANET!\n\n(WIP)",
+  "serverSize": 50,
+  "root": true,
+  "universeRuntimeCreation": false,
+  "templatePlace": ""
+}

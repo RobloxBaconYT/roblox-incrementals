@@ -1,0 +1,23 @@
+{
+  "name": "FusionIncremental",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "FusionServer": {
+        "$path": "src/server/FusionServer"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "FusionClient": {
+          "$path": "src/client/FusionClient"
+        }
+      }
+    }
+  }
+}
